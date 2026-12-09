@@ -49,7 +49,7 @@ class ListDemoMain {
 
 }
 
-public class ListDemo{
+public class List{
     public static void main(String[] args) {
     ListDemoMain lm = new ListDemoMain();
 
